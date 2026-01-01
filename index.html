@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Haiiiiii atthea disini</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f6c1cc;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+h1 {
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+img {
+    width: 100%;
+    max-width: 280px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.text {
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 20px 0;
+}
+
+button {
+    background: white;
+    color: #e26a8d;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.game {
+    margin-top: 35px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 20px;
+}
+
+#box {
+    width: 60px;
+    height: 60px;
+    background: white;
+    margin: 15px auto;
+    border-radius: 8px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<audio id="musik" loop>
+    <source src="lagu.mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="document.getElementById('musik').play()">
+    Play Music
+</button>
+
+
+<div class="container">
+    <h1>Untuk Kamu</h1>
+
+    <!-- Foto -->
+    <img src="foto.jpg" alt="Foto">
+
+    <!-- Teks -->
+    <div class="text" id="teks">
+        HBD ayya.<br>
+        Tidak perlu panjang, yang penting jujur dan sederhana.
+    </div>
+
+    <!-- Button -->
+    <button onclick="gantiTeks()">Ubah Teks</button>
+    <button onclick="alert('Terima kasih sudah membaca')">Pesan</button>
+
+    <!-- Game -->
+    <div class="game">
+        <p>Game kecil: klik kotak</p>
+        <div id="box" onclick="tambah()"></div>
+        <p>Skor: <span id="skor">0</span></p>
+    </div>
+</div>
+
+<script>
+let skor = 0;
+
+function tambah() {
+    skor++;
+    document.getElementById("skor").innerText = skor;
+}
+
+function gantiTeks() {
+    document.getElementById("teks").innerHTML =
+    "Kadang hal sederhana justru yang paling berarti.";
+}
+</script>
+
+</body>
+</html>
+
